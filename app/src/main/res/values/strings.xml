@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pract5Color</string>
+    <string name="red_button">Красный</string>
+    <string name="yellow_button">Желтый</string>
+    <string name="green_button">Зеленый</string>
+    <string name="default_color">Текущий цвет: Красный</string>
+    <string name="red_color_text">Текущий цвет: Красный</string>
+    <string name="yellow_color_text">Текущий цвет: Желтый</string>
+    <string name="green_color_text">Текущий цвет: Зеленый</string>
+</resources>
